@@ -1,0 +1,125 @@
+/* =========================================
+   Temperature Converter – style.css
+   ========================================= */
+
+/* ---------- 1. Variables (colour palette) ---------- */
+:root {
+  --primary: #6366f1;
+  --primary-dark: #4f46e5;
+  --gradient-start: #38bdf8;
+  --white: #ffffff;
+  --border: #cbd5e1;
+  --error: #dc2626;
+  --result-bg: #eef2ff;
+  --text: #1f2937;
+  --radius: 8px;
+}
+
+/* ---------- 2. Reset & base ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--gradient-start), var(--primary));
+}
+
+/* ---------- 3. Converter card ---------- */
+.converter {
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* ---------- 4. Form controls ---------- */
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* ---------- 5. Convert button ---------- */
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px;
+  font-size: 1rem;
+  color: var(--white);
+  background: var(--primary);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ---------- 6. Error message ---------- */
+.error {
+  min-height: 20px;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: var(--error);
+}
+
+/* ---------- 7. Results ---------- */
+.result p {
+  margin-top: 8px;
+  padding: 10px 14px;
+  background: var(--result-bg);
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+
+/* ---------- 8. Responsive ---------- */
+@media (max-width: 480px) {
+  .converter {
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+}
