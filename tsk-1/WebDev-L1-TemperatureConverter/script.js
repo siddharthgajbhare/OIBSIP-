@@ -1,6 +1,4 @@
-/* =========================================
-Temperature Converter – script.js
-========================================= */
+
 
 // ---------- 1. Grab DOM elements ----------
 const valueInput = document.getElementById('value');
