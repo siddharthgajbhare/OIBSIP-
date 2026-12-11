@@ -1,4 +1,3 @@
-# OIBSIP-
 # 🚀 Oasis Infobyte Internship 
 
 Welcome to my **Oasis Infobyte Internship Repository**!
