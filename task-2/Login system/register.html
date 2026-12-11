@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+  <main class="card">
+    <h1>Create account</h1>
+    <form id="registerForm" novalidate>
+      <label for="username">Username or email</label>
+      <input id="username" name="username" type="text" autocomplete="username">
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="new-password">
+      <p class="hint">At least 8 characters, including 1 number.</p>
+
+      <button type="submit">Register</button>
+    </form>
+    <div id="message" class="message" role="alert"></div>
+    <p class="switch">Already have an account? <a href="login.html">Log in</a></p>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

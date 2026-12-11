@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Hidden until auth.js confirms a session, so nothing flashes for logged-out visitors -->
+<body data-page="dashboard" hidden>
+  <main class="card">
+    <h1 id="welcome">Welcome</h1>
+    <p id="since" class="hint"></p>
+    <p style="margin-top:16px">This page is only visible to logged-in users.</p>
+    <button id="logoutBtn" class="logout">Logout</button>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>
