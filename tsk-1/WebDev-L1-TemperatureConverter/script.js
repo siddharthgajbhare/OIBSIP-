@@ -69,8 +69,15 @@ function convert() {
   if (celsius < ABSOLUTE_ZERO_C - EPSILON) {
     showError('Temperature cannot be below absolute zero (−273.15°C / −459.67°F /
   0 K).'); return; } // Convert and display all three units const fahrenheit=celsiusToFahrenheit(celsius); const
+<<<<<<< HEAD
     kelvin = celsiusToKelvin(celsius); showResult(celsius, fahrenheit, kelvin);
   } // ---------- 6. Event listeners
   ----------convertBtn.addEventListener('click', convert); valueInput.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') convert();
   });
+=======
+  kelvin=celsiusToKelvin(celsius); showResult(celsius, fahrenheit, kelvin); } // ---------- 6. Event listeners
+  ---------- convertBtn.addEventListener('click', convert); valueInput.addEventListener('keydown', (e)=> {
+  if (e.key === 'Enter') convert();
+  });
+>>>>>>> 22724567ffb96f8f661468d3c36798572fec1670
