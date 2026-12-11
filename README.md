@@ -1,92 +1,89 @@
-# 🚀 Oasis Infobyte Internship 
+# OIBSIP: Oasis Infobyte Internship Projects
 
-Welcome to my **Oasis Infobyte Internship Repository**!
+Projects I built during my **Oasis Infobyte Summer Internship Program (OIBSIP)**. The repository is split by technology: web development (HTML, CSS, JavaScript), Android apps (Java and XML), and desktop and console programs (Java).
 
-This repository contains all the projects and tasks completed during my internship at **Oasis Infobyte**. Each task is organized into a separate folder following the official internship submission guidelines.
-
-## 👨‍💻 About Me
-
-- **Name:** Siddharth Gajbhare
-- **Role:** Intern
-- **Domain:** [Your Assigned Track]
-- **College:** Vidyavardhini's College of Engineering and Technology
-- **Department:** Information Technology
-
-## 🎯 Internship Objectives
-
-- Gain practical industry experience.
-- Improve technical and problem-solving skills.
-- Develop real-world projects.
-- Learn industry-standard development practices.
-- Build a professional project portfolio.
-
-## 📂 Repository Structure
-
-```text
-OIBSIP/
-│
-├── WebDev-L1-LandingPage/
-│   ├── index.html
-│   ├── style.css
-│   ├── script.js
-│   ├── README.md
-│   └── screenshots/
-│
-├── Python-Task2-BMICalculator/
-│   ├── main.py
-│   ├── README.md
-│   └── screenshots/
-│
-└── README.md
-```
-
-*Note: The above folders are examples. Actual folders will depend on my assigned tasks.*
-
-## 🛠️ Technologies & Tools
-
-Technologies used across my internship projects may include:
-
-- HTML5
-- CSS3
-- JavaScript
-- Python
-- React.js
-- Node.js
-- Git & GitHub
-- Visual Studio Code
-
-## 📋 Internship Task Submissions
-
-| Task | Project | Status |
-|---|---|---|
-| Task 1 | Coming Soon | Pending |
-| Task 2 | Coming Soon | Pending |
-| Task 3 | Coming Soon | Pending |
-
-## 📌 Project Documentation
-
-Each project folder includes:
-
-- Source code
-- Project-specific README.md
-- Screenshots and outputs
-- Relevant documentation
-
-## 📹 Project Demonstrations
-
-Project demonstration videos will be shared through my LinkedIn profile.
-
-## 🔗 Connect With Me
-
-- **GitHub:** [Siddharth Gajbhare](https://github.com/siddharthgajbhare)
-- **LinkedIn:** [Add Your LinkedIn Profile URL](https://www.linkedin.com/)
-
-## 🙏 Acknowledgement
-
-I sincerely thank **Oasis Infobyte** for providing me with this internship opportunity and helping me improve my technical skills through practical project development.
+**Author:** Siddharth Gajbhare
 
 ---
 
-⭐ Thank you for visiting my repository!
+## Table of Contents
 
-**#OasisInfobyte #OIBSIP #Internship #LearningByDoing**
+- [Project Structure](#project-structure)
+- [Web Development](#web-development)
+- [Android Development](#android-development)
+- [Java Development](#java-development)
+- [How to Run](#how-to-run)
+- [Contact](#contact)
+
+---
+
+## Project Structure
+
+```
+OIBSIP-/
+├── Web-Development/
+│   ├── Task1-Calculator/
+│   ├── Task2-Tribute-Page/
+│   ├── Task3-Todo-App/
+│   └── Task4-Login-Authentication/
+├── Android-Development/
+│   ├── Task1-Unit-Converter/
+│   ├── Task2-Todo-With-Login/
+│   ├── Task3-Calculator/
+│   ├── Task4-Quiz-App/
+│   └── Task5-Stopwatch/
+└── Java-Development/
+    ├── Task1-Online-Reservation-System/
+    ├── Task2-Number-Guessing-Game/
+    ├── Task3-ATM-Interface/
+    └── Task4-Online-Examination-System/
+```
+
+---
+
+## Web Development
+
+**Tech stack:** HTML5, CSS3, JavaScript (vanilla)
+
+| Task | Description | Key features |
+|------|-------------|--------------|
+| Calculator | Browser-based calculator | CSS Grid layout, operator chaining, backspace, division-by-zero handling, no `eval()` |
+| Tribute Page | Responsive page honouring Marie Curie | Biography, timeline, styled quote block, two fonts, multiple section colours |
+| To-Do App | Task manager | Add, edit, delete, complete tasks; pending and completed lists with counts; timestamps; `localStorage` persistence |
+| Login Authentication | Client-side register and login system | Password rules, duplicate check, salted SHA-256 hashing, protected dashboard, logout |
+
+---
+
+## Android Development
+
+**Tech stack:** Android Studio, Java, XML (SQLite for the To-Do app)
+
+| Task | Description | Key features |
+|------|-------------|--------------|
+| Unit Converter | Converts between units | Length, weight and temperature; Spinners; Toast validation |
+| To-Do with Login | Personal task manager | Sign-up and login, hashed passwords, SQLite storage per user, add, complete and delete tasks, logout |
+| Calculator | Four-function calculator | GridLayout buttons, operator precedence, backspace, "Error" on division by zero |
+| Quiz App | Multiple-choice quiz | 10 shuffled questions, green and red answer feedback, score and results screen, restart |
+| Stopwatch | Timer with laps | Start, stop, reset, lap list, lifecycle-safe timing with `Handler` and `Runnable` |
+
+---
+
+## Java Development
+
+**Tech stack:** Java, Swing, JDBC, SQLite
+
+| Task | Description | Key features |
+|------|-------------|--------------|
+| Online Reservation System | Swing app for booking and cancelling tickets | Login, booking form with auto-filled train name, auto-generated PNR, cancellation by PNR, SQLite with `PreparedStatement` |
+| Number Guessing Game | Console game | Easy, Medium and Hard levels, attempt limit, hints, multi-round scoreboard |
+| ATM Interface | Console banking simulation (OOP) | PIN login with 3 attempts, withdraw, deposit, transfer, transaction history |
+| Online Examination System | Swing MCQ exam | Login, profile update, countdown timer with auto-submit, result breakdown, quit confirmation |
+
+---
+
+## How to Run
+
+**Web projects:** open the task's `index.html` in any modern browser (or `register.html` for the login system).
+
+**Android projects:**
+1. Open the task folder in Android
