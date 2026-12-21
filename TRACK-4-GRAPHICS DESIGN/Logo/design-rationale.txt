@@ -1,0 +1,3 @@
+Lumen Studio logo: design rationale
+
+Lumen means light, so the symbol is a half sun resting on a single horizon line: the moment an idea first appears. Amber carries the warmth and optimism of that light, while deep navy brings the trust, depth and craft a design studio needs. I kept it to one shape and one line, set beside a spaced-out sans-serif wordmark, so it stays recognisable at favicon size and in a single colour.
