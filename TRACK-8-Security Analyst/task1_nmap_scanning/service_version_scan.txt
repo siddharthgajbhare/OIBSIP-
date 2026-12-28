@@ -1,0 +1,112 @@
+# Nmap 7.94SVN scan initiated Mon Dec 28 18:16:04 2026 as: nmap -sV -p 2024,28471,38829,41313 -oN service_version_scan.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000038s latency).
+
+PORT      STATE SERVICE    VERSION
+2024/tcp  open  tcpwrapped
+28471/tcp open  unknown
+38829/tcp open  unknown
+41313/tcp open  unknown
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port28471-TCP:V=7.94SVN%I=7%D=12/28%Time=6B325A17%P=x86_64-pc-linux-gnu
+SF:%r(GetRequest,52,"HTTP/1\.1\x20403\x20Forbidden\r\nDate:\x20Mon,\x2028\
+SF:x20Dec\x202026\x2012:46:15\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(H
+SF:TTPOptions,52,"HTTP/1\.1\x20403\x20Forbidden\r\nDate:\x20Mon,\x2028\x20
+SF:Dec\x202026\x2012:46:15\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(RTSP
+SF:Request,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\
+SF:r\n\r\n")%r(RPCCheck,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnecti
+SF:on:\x20close\r\n\r\n")%r(DNSVersionBindReqTCP,2F,"HTTP/1\.1\x20400\x20B
+SF:ad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(DNSStatusRequestTCP,2
+SF:F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")
+SF:%r(Help,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\
+SF:r\n\r\n")%r(SSLSessionReq,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nCon
+SF:nection:\x20close\r\n\r\n")%r(TerminalServerCookie,2F,"HTTP/1\.1\x20400
+SF:\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(TLSSessionReq,2F
+SF:,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%
+SF:r(Kerberos,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20clo
+SF:se\r\n\r\n")%r(SMBProgNeg,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nCon
+SF:nection:\x20close\r\n\r\n")%r(X11Probe,2F,"HTTP/1\.1\x20400\x20Bad\x20R
+SF:equest\r\nConnection:\x20close\r\n\r\n")%r(FourOhFourRequest,52,"HTTP/1
+SF:\.1\x20403\x20Forbidden\r\nDate:\x20Mon,\x2028\x20Dec\x202026\x2012:46:
+SF:15\x20GMT\r\nConnection:\x20close\r\n\r\n")%r(LPDString,2F,"HTTP/1\.1\x
+SF:20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(LDAPSearchR
+SF:eq,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r
+SF:\n")%r(LDAPBindReq,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection
+SF::\x20close\r\n\r\n")%r(SIPOptions,2F,"HTTP/1\.1\x20400\x20Bad\x20Reques
+SF:t\r\nConnection:\x20close\r\n\r\n")%r(LANDesk-RC,2F,"HTTP/1\.1\x20400\x
+SF:20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(TerminalServer,2F,
+SF:"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r
+SF:(NCP,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n
+SF:\r\n")%r(NotesRPC,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:
+SF:\x20close\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port38829-TCP:V=7.94SVN%I=7%D=12/28%Time=6B325A12%P=x86_64-pc-linux-gnu
+SF:%r(GenericLines,178,"HTTP/1\.1\x20405\x20Method\x20Not\x20Allowed\r\nCo
+SF:ntent-Type:\x20text/plain;\x20charset=utf-8\r\nContent-Length:\x20260\r
+SF:\nConnection:\x20close\r\n\r\nagent-proxy\x20relay:\x20this\x20proxy\x2
+SF:0only\x20accepts\x20HTTPS\x20CONNECT\x20tunnels\.\x20Plain-HTTP/absolut
+SF:e-form\x20requests\x20are\x20not\x20supported\x20\xe2\x80\x94\x20common
+SF:\x20causes\x20are\x20axios\x20releases\x20before\x201\.16\.1\x20\(broke
+SF:n\x20HTTPS\x20proxy\x20handling\)\x20or\x20a\x20tool\x20configured\x20w
+SF:ith\x20HTTP_PROXY\x20pointing\x20at\x20this\x20relay\.\n")%r(GetRequest
+SF:,178,"HTTP/1\.1\x20405\x20Method\x20Not\x20Allowed\r\nContent-Type:\x20
+SF:text/plain;\x20charset=utf-8\r\nContent-Length:\x20260\r\nConnection:\x
+SF:20close\r\n\r\nagent-proxy\x20relay:\x20this\x20proxy\x20only\x20accept
+SF:s\x20HTTPS\x20CONNECT\x20tunnels\.\x20Plain-HTTP/absolute-form\x20reque
+SF:sts\x20are\x20not\x20supported\x20\xe2\x80\x94\x20common\x20causes\x20a
+SF:re\x20axios\x20releases\x20before\x201\.16\.1\x20\(broken\x20HTTPS\x20p
+SF:roxy\x20handling\)\x20or\x20a\x20tool\x20configured\x20with\x20HTTP_PRO
+SF:XY\x20pointing\x20at\x20this\x20relay\.\n")%r(HTTPOptions,178,"HTTP/1\.
+SF:1\x20405\x20Method\x20Not\x20Allowed\r\nContent-Type:\x20text/plain;\x2
+SF:0charset=utf-8\r\nContent-Length:\x20260\r\nConnection:\x20close\r\n\r\
+SF:nagent-proxy\x20relay:\x20this\x20proxy\x20only\x20accepts\x20HTTPS\x20
+SF:CONNECT\x20tunnels\.\x20Plain-HTTP/absolute-form\x20requests\x20are\x20
+SF:not\x20supported\x20\xe2\x80\x94\x20common\x20causes\x20are\x20axios\x2
+SF:0releases\x20before\x201\.16\.1\x20\(broken\x20HTTPS\x20proxy\x20handli
+SF:ng\)\x20or\x20a\x20tool\x20configured\x20with\x20HTTP_PROXY\x20pointing
+SF:\x20at\x20this\x20relay\.\n")%r(RTSPRequest,178,"HTTP/1\.1\x20405\x20Me
+SF:thod\x20Not\x20Allowed\r\nContent-Type:\x20text/plain;\x20charset=utf-8
+SF:\r\nContent-Length:\x20260\r\nConnection:\x20close\r\n\r\nagent-proxy\x
+SF:20relay:\x20this\x20proxy\x20only\x20accepts\x20HTTPS\x20CONNECT\x20tun
+SF:nels\.\x20Plain-HTTP/absolute-form\x20requests\x20are\x20not\x20support
+SF:ed\x20\xe2\x80\x94\x20common\x20causes\x20are\x20axios\x20releases\x20b
+SF:efore\x201\.16\.1\x20\(broken\x20HTTPS\x20proxy\x20handling\)\x20or\x20
+SF:a\x20tool\x20configured\x20with\x20HTTP_PROXY\x20pointing\x20at\x20this
+SF:\x20relay\.\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port41313-TCP:V=7.94SVN%I=7%D=12/28%Time=6B325A12%P=x86_64-pc-linux-gnu
+SF:%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:
+SF:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20
+SF:Bad\x20Request")%r(GetRequest,AD,"HTTP/1\.0\x20401\x20Unauthorized\r\nC
+SF:ontent-Type:\x20text/plain;\x20charset=utf-8\r\nX-Content-Type-Options:
+SF:\x20nosniff\r\nDate:\x20Mon,\x2028\x20Dec\x202026\x2012:46:10\x20GMT\r\
+SF:nContent-Length:\x2013\r\n\r\nUnauthorized\n")%r(HTTPOptions,AD,"HTTP/1
+SF:\.0\x20401\x20Unauthorized\r\nContent-Type:\x20text/plain;\x20charset=u
+SF:tf-8\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Mon,\x2028\x20De
+SF:c\x202026\x2012:46:10\x20GMT\r\nContent-Length:\x2013\r\n\r\nUnauthoriz
+SF:ed\n")%r(RTSPRequest,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-
+SF:Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n40
+SF:0\x20Bad\x20Request")%r(Help,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\n
+SF:Content-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r
+SF:\n\r\n400\x20Bad\x20Request")%r(SSLSessionReq,67,"HTTP/1\.1\x20400\x20B
+SF:ad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConne
+SF:ction:\x20close\r\n\r\n400\x20Bad\x20Request")%r(TerminalServerCookie,6
+SF:7,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x
+SF:20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%
+SF:r(TLSSessionReq,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:
+SF:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20
+SF:Bad\x20Request")%r(Kerberos,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nC
+SF:ontent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\
+SF:n\r\n400\x20Bad\x20Request")%r(FourOhFourRequest,AD,"HTTP/1\.0\x20401\x
+SF:20Unauthorized\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nX-Co
+SF:ntent-Type-Options:\x20nosniff\r\nDate:\x20Mon,\x2028\x20Dec\x202026\x2
+SF:012:46:35\x20GMT\r\nContent-Length:\x2013\r\n\r\nUnauthorized\n")%r(LPD
+SF:String,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/
+SF:plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Re
+SF:quest")%r(LDAPSearchReq,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConte
+SF:nt-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\
+SF:n400\x20Bad\x20Request");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 28 18:17:58 2026 -- 1 IP address (1 host up) scanned in 114.87 seconds

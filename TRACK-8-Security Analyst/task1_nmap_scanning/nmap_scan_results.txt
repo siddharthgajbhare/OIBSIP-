@@ -1,0 +1,86 @@
+===============================================================================
+NMAP SCAN RESULTS
+===============================================================================
+Target: 127.0.0.1 (localhost)
+Scanner: Nmap 7.94SVN
+Date: 2026-12-28
+
+-------------------------------------------------------------------------------
+NOTE ON THIS COPY OF THE RESULTS
+-------------------------------------------------------------------------------
+The three scans below (basic, -sV, -O) were actually executed against localhost
+in the environment this project was built in. That environment is a minimal
+cloud sandbox, not a normal desktop/VM, so its open ports are internal
+plumbing (an outbound HTTPS proxy, not a typical teaching example) rather than
+familiar services like SSH or a web server. The real, raw output is kept below
+for transparency, but for the write-up and "what does each port mean" analysis
+that this task actually asks for, use the REFERENCE EXAMPLE further down (or,
+better, replace all of this with your own scan of a Kali/Ubuntu VM you control
+-- that is what the checklist expects and what a reviewer will want to see
+screenshots of).
+
+-------------------------------------------------------------------------------
+1) BASIC SCAN  --  nmap 127.0.0.1
+-------------------------------------------------------------------------------
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-28 18:18 IST
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0000010s latency).
+All 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+Nmap done: 1 IP address (1 host up) scanned in 0.07 seconds
+
+(The default scan only checks Nmap's top 1000 ports, so the sandbox's
+non-standard listener ports above 20000 do not show up here -- which is itself
+a good illustration of why a full-range scan, -p-, matters.)
+
+-------------------------------------------------------------------------------
+2) FULL-RANGE SCAN  --  nmap -p- --min-rate 1000 127.0.0.1
+-------------------------------------------------------------------------------
+PORT      STATE SERVICE
+2024/tcp  open  xinuexpansion4   (Nmap's best guess from its port-name database)
+28471/tcp open  unknown
+38829/tcp open  unknown
+41313/tcp open  unknown
+
+-------------------------------------------------------------------------------
+3) SERVICE/VERSION SCAN  --  nmap -sV -p 2024,28471,38829,41313 127.0.0.1
+-------------------------------------------------------------------------------
+PORT      STATE SERVICE    VERSION
+2024/tcp  open  tcpwrapped
+28471/tcp open  unknown
+38829/tcp open  unknown
+41313/tcp open  unknown
+(3 services could not be positively identified; this is common for
+non-standard internal services that don't speak a recognised protocol.)
+
+-------------------------------------------------------------------------------
+4) OS DETECTION SCAN  --  nmap -O 127.0.0.1
+-------------------------------------------------------------------------------
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000042s latency).
+All 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+Too many fingerprints match this host to give specific OS details
+Network Distance: 0 hops
+(OS fingerprinting needs at least one open and one closed port on the target
+to work reliably; loopback scans of a container often give an inconclusive
+result for this reason.)
+
+===============================================================================
+REFERENCE EXAMPLE -- what a typical scan of a fresh Ubuntu/Kali VM looks like
+===============================================================================
+Use this as a template for the write-up once you scan your own VM.
+
+$ nmap 192.168.56.10
+PORT     STATE SERVICE
+22/tcp   open  ssh
+80/tcp   open  http
+3306/tcp open  mysql
+
+$ nmap -sV 192.168.56.10
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 8.9p1 Ubuntu 3ubuntu0.6
+80/tcp   open  http    Apache httpd 2.4.52
+3306/tcp open  mysql   MySQL 8.0.36-0ubuntu0.22.04.1
+
+$ nmap -O 192.168.56.10
+OS details: Linux 5.4 - 5.15 (likely Ubuntu)
